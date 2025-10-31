@@ -1,0 +1,19 @@
+{
+  "name": "cdk-app",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@types/node": "^24.9.2",
+    "aws-cdk": "^2.1031.1",
+    "aws-cdk-lib": "^2.221.1",
+    "constructs": "^10.4.2",
+    "typescript": "^5.9.3"
+  }
+}
